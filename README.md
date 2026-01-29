@@ -104,7 +104,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-Your Name - [@yourusername](https://github.com/yourusername)
+[@hinaamin375](https://github.com/hinaamin375)
 
 ## 🙏 Acknowledgments
 
@@ -112,9 +112,7 @@ Your Name - [@yourusername](https://github.com/yourusername)
 - Demonstrates object-oriented programming principles
 - Implements basic banking operations and workflows
 
-## 📧 Contact
 
-For any queries or suggestions, please open an issue or reach out via [your-email@example.com](mailto:your-email@example.com)
 
 ---
 
